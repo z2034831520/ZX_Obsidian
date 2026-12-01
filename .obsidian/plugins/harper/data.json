@@ -1,6 +1,6 @@
 {
+  "ignoredLints": "{\"context_hashes\":[16122580857804099556,15565424077521072720]}",
   "useWebWorker": true,
-  "lintEnabled": true,
   "lintSettings": {
     "ABitOfPlural": null,
     "ACoupleMore": null,
@@ -973,5 +973,10 @@
     "YourOutClauseAgreement": null,
     "YourPredicateAdjective": null,
     "Yourself": null
-  }
+  },
+  "userDictionary": [],
+  "dialect": 0,
+  "delay": -1,
+  "lintEnabled": true,
+  "useWebStyleLints": false
 }
