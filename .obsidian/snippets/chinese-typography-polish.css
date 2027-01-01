@@ -1,0 +1,108 @@
+/*
+ * Chinese Typography & Content Polish for Obsidian (AnuPpuccin-friendly)
+ * 仅优化文档正文显示效果，兼容深浅模式，不覆盖原有侧边栏字号与 AnuPpuccin 配色。
+ */
+
+body {
+  /* 适配大字号时的舒适阅读行宽与中文行距 */
+  --file-line-width: 860px;
+  --line-height-normal: 1.75;
+  --p-spacing: 1.15rem;
+  --list-spacing: 0.3em;
+}
+
+/* 1. 段落与正文渲染优化 */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 2. 标题层级间距与柔和底部分隔线（保留 AnuPpuccin 彩色标题） */
+.markdown-preview-view h1,
+.markdown-preview-view h2 {
+  padding-bottom: 0.28em;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.markdown-preview-view h1 { margin-top: 1.6em; margin-bottom: 0.7em; }
+.markdown-preview-view h2 { margin-top: 1.45em; margin-bottom: 0.6em; }
+.markdown-preview-view h3 { margin-top: 1.25em; margin-bottom: 0.45em; }
+
+/* 3. 图片居中、圆角与柔和阴影 */
+.markdown-rendered img:not(.emoji),
+.markdown-source-view.mod-cm6 .image-embed img {
+  display: block;
+  margin: 1rem auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.markdown-rendered img:not(.emoji):hover,
+.markdown-source-view.mod-cm6 .image-embed img:hover {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+}
+
+/* 4. 引用块（Blockquote）柔和底色与圆角 */
+.markdown-rendered blockquote {
+  background-color: color-mix(in srgb, var(--background-secondary) 75%, transparent);
+  border-inline-start: 4px solid var(--interactive-accent);
+  border-radius: 0 8px 8px 0;
+  padding: 0.7em 1.1em;
+  margin: 1em 0;
+}
+
+/* 5. 行内代码与代码块（启用 JetBrains Mono 连字） */
+.markdown-rendered :not(pre) > code,
+.markdown-source-view.mod-cm6 .cm-inline-code {
+  padding: 0.12em 0.38em;
+  border-radius: 5px;
+  font-size: 0.88em;
+}
+
+.markdown-rendered pre,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock {
+  font-variant-ligatures: contextual;
+}
+
+.markdown-rendered pre {
+  border-radius: 10px;
+  border: 1px solid var(--background-modifier-border);
+  padding: 0.9em 1.1em;
+}
+
+/* 6. 表格排版优化（清晰边框、舒适留白、行悬停高亮） */
+.markdown-rendered table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 1em 0;
+}
+
+.markdown-rendered th,
+.markdown-rendered td {
+  padding: 0.55em 0.85em;
+}
+
+.markdown-rendered tbody tr:hover {
+  background-color: color-mix(in srgb, var(--background-modifier-hover) 65%, transparent);
+}
+
+/* 7. 柔和渐变分割线 */
+.markdown-rendered hr,
+.markdown-source-view.mod-cm6 .hr hr {
+  border: none;
+  height: 1px;
+  margin: 1.6em 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--background-modifier-border) 20%,
+    var(--background-modifier-border) 80%,
+    transparent
+  );
+}

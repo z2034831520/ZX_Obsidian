@@ -4,8 +4,12 @@
   "cssTheme": "AnuPpuccin",
   "enabledCssSnippets": [
     "extended-colorschemes",
-    "sidebar-font-size"
+    "sidebar-font-size",
+    "chinese-typography-polish"
   ],
   "theme": "obsidian",
-  "showRibbon": true
+  "showRibbon": true,
+  "interfaceFontFamily": "Noto Sans CJK SC",
+  "textFontFamily": "LXGW WenKai, Noto Sans CJK SC",
+  "monospaceFontFamily": "JetBrains Mono, LXGW WenKai Mono"
 }
