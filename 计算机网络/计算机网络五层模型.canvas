@@ -9,7 +9,7 @@
 		{"id":"5952cb8e3f5541db","type":"text","text":"## 应用层\n\n面向应用进程提供网络服务。\n示例：HTTP、DNS。\n\n当前尚无独立应用层笔记；右侧引用已有七层模型中的应用层小节。","x":40,"y":60,"width":340,"height":210,"color":"6"},
 		{"id":"5bdedf2da65f4664","type":"file","file":"计算机网络/计算机网络七层网络模型.md","subpath":"#应用层（第七层）","x":440,"y":60,"width":740,"height":210},
 		{"id":"9be51fbd2526449a","type":"text","text":"## 传输层\n\n提供端到端进程通信。\n关键内容：端口、TCP、UDP、可靠传输。","x":40,"y":440,"width":340,"height":210,"color":"5"},
-		{"id":"7376f31fe3f34a4a","type":"file","file":"计算机网络/传输层.md","x":440,"y":440,"width":740,"height":210},
+		{"id":"7376f31fe3f34a4a","type":"file","file":"计算机网络/运输层.md","x":440,"y":440,"width":740,"height":210},
 		{"id":"9645954f26ce47f7","type":"text","text":"## 网络层\n\n负责跨网络寻址与路由转发。\n关键内容：IP、路由、子网、ICMP。","x":40,"y":820,"width":340,"height":210,"color":"4"},
 		{"id":"9ead18064dc24daf","type":"file","file":"计算机网络/网络层.md","x":440,"y":820,"width":350,"height":210},
 		{"id":"df1814a91b6a49de","type":"file","file":"计算机网络/ARP协议网络实验.md","x":830,"y":820,"width":350,"height":210},
