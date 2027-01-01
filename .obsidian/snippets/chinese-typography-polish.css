@@ -18,13 +18,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* 2. 标题层级间距与柔和底部分隔线（保留 AnuPpuccin 彩色标题） */
-.markdown-preview-view h1,
-.markdown-preview-view h2 {
-  padding-bottom: 0.28em;
-  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
-}
-
+/* 2. 标题层级间距（颜色与 H1/H2 分隔线交给 AnuPpuccin Style Settings 统一控制） */
 .markdown-preview-view h1 { margin-top: 1.6em; margin-bottom: 0.7em; }
 .markdown-preview-view h2 { margin-top: 1.45em; margin-bottom: 0.6em; }
 .markdown-preview-view h3 { margin-top: 1.25em; margin-bottom: 0.45em; }
