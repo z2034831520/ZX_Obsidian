@@ -66,7 +66,7 @@ body {
   font-variant-ligatures: contextual;
 }
 
-.markdown-rendered pre {
+.markdown-rendered pre:not(.code-styler-pre) {
   border-radius: 10px;
   border: 1px solid var(--background-modifier-border);
   padding: 0.9em 1.1em;

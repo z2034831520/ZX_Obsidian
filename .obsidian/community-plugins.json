@@ -20,5 +20,9 @@
   "templater-obsidian",
   "dataview",
   "advanced-rename-and-delete-handler",
-  "harper"
+  "harper",
+  "easy-typing-obsidian",
+  "obsidian-image-toolkit",
+  "obsidian-quiet-outline",
+  "code-styler"
 ]
